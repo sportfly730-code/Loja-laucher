@@ -1,3 +1,19 @@
 {
-  "apps": []
+  "apps": [
+    {
+      "nome": "Bonito TV",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Bonito.Tv.apk",
+      "sha256": "b962aec3b91bc7b19271691d1286b2cb73a18320af6b4420bcc81ad33f20643d"
+    },
+    {
+      "nome": "HigTV",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Higtv.apk",
+      "sha256": "3b32650d99203e1cb7357381eb4a3c86b77aeb1bd5dfb78d247ddd7168da4eef"
+    },
+    {
+      "nome": "Xplay TV",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Xplay.TV.apk",
+      "sha256": "66372608645d0d1408dba0162b111d2230eef4f2930ee57d7e1795e2c9741c01"
+    }
+  ]
 }
