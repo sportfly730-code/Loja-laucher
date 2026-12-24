@@ -161,6 +161,16 @@
       "file_size": 26686033
     },
     {
+      "nome": "Romance Reels",
+      "package_name": "com.novadrama.shorts",
+      "version_code": 20036,
+      "version_name": "1.6.5",
+      "category": "TV",
+      "sha256": "ed9a0e3f2eadcb213151a7c98c5840927e407dd508be07adde0d3301db92167e",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Romance.Reels_Vip.-.v1.6.5_Tekmods.com.apk",
+      "file_size": 129919348
+    },
+    {
       "nome": "Space Orbit Pay",
       "package_name": "com.spacep2p.orbitpay",
       "version_code": 13,
