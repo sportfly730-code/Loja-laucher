@@ -1,0 +1,113 @@
+name: Atualizar Loja Will
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/atualizar-loja.yml']
+  workflow_dispatch:
+  release:
+    types: [published, edited]
+  schedule:
+    - cron: '13,43 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: loja-will
+  cancel-in-progress: false
+jobs:
+  catalogo:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Listar APKs da release 1.0
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/1.0" --jq .id)
+          gh api --paginate "repos/$GITHUB_REPOSITORY/releases/$id/assets?per_page=100" | jq -s 'add' > assets.json
+      - name: Gerar catálogo
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os, re, subprocess, tempfile
+          from pathlib import Path
+          
+          repo = os.environ["GITHUB_REPOSITORY"]
+          base = "https://github.com/" + repo + "/releases/download/1.0/"
+          assets = json.loads(Path("assets.json").read_text())
+          old = json.loads(Path("loja.json").read_text())
+          cache = {a["sha256"]:a for a in old["apps"] + old.get("outras_versoes", [])
+                   if a.get("sha256") and a.get("package_name") and a.get("version_code")}
+          labels = {a["download"]:a["nome"] for a in old["apps"] if "download" in a and "nome" in a}
+          tools = sorted(Path(os.environ["ANDROID_HOME"],"build-tools").glob("*/aapt"),reverse=True)
+          if not tools: raise RuntimeError("Android Build Tools indisponível")
+          aapt = str(tools[0])
+          signer = str(tools[0].with_name("apksigner"))
+          bad = []
+          ignored = {a["sha256"] for a in old.get("invalidos", [])}
+          class Invalid(Exception): pass
+          def metadata(o):
+              url = o["browser_download_url"]
+              if not url.startswith(base) or ".." in url:
+                  raise ValueError("Link incompatível com a launcher")
+              digest = (o.get("digest") or "").removeprefix("sha256:")
+              if digest in ignored: raise Invalid(digest)
+              if digest in cache:
+                  row = cache[digest].copy()
+              else:
+                  with tempfile.TemporaryDirectory() as temp:
+                      apk = Path(temp,"app.apk")
+                      subprocess.run(["curl","-fsSL","--proto","=https","--max-time","180","--retry","2","-o",str(apk),url],check=True)
+                      with apk.open("rb") as f:
+                          sha = hashlib.file_digest(f,"sha256").hexdigest()
+                      if (digest and digest != sha) or apk.stat().st_size != o["size"]:
+                          raise ValueError("Arquivo incompleto ou divergente")
+                      if subprocess.run([signer,"verify",str(apk)],capture_output=True,timeout=120).returncode: raise Invalid(sha)
+                      result = subprocess.run([aapt,"dump","badging",str(apk)],capture_output=True,timeout=60)
+                      if result.returncode: raise Invalid(sha)
+                      text = result.stdout.decode(errors="replace")
+                  pkg, code, version = re.search(r"package: name='([^']+)' versionCode='([0-9]+)' versionName='([^']*)'",text).groups()
+                  names = dict(re.findall(r"^application-label([^:]*):'(.*)'$",text,re.M))
+                  label = names.get("-pt-BR") or names.get("") or o["name"][:-4].replace("."," ")
+                  row = dict(nome=labels.get(url,label),package_name=pkg,version_code=int(code),
+                             version_name=version or str(code),category="TV",sha256=sha)
+              row.update(download=url,file_size=o["size"])
+              return row
+          
+          best, others = {}, []
+          for o in sorted(assets,key=lambda x:x["id"]):
+              if not o["name"].endswith(".apk"): continue
+              if o["state"] != "uploaded": raise ValueError("Upload em andamento")
+              try:
+                  row = metadata(o)
+              except Invalid as error:
+                  bad.append(dict(arquivo=o["name"],sha256=str(error)))
+                  print("::warning::APK inválido ignorado. ID",o["id"])
+                  continue
+              pkg = row["package_name"]
+              prev = best.get(pkg)
+              if prev:
+                  if prev["version_code"]>row["version_code"]: row,prev=prev,row
+                  others.append(prev)
+              best[pkg] = row
+          if not best: raise ValueError("Nenhum APK pronto. Catálogo anterior preservado.")
+          result = dict(apps=sorted(best.values(),key=lambda a:a["nome"].casefold()),outras_versoes=others,invalidos=bad)
+          data = (json.dumps(result,ensure_ascii=False,indent=2)+"\n").encode()
+          if len(data)>2097152: raise ValueError("Catálogo excede o limite da launcher")
+          Path("loja.json").write_bytes(data)
+          print(len(best),"apps diferentes,",len(others),"versões repetidas")
+          PY
+      - name: Publicar somente se houver mudança
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          if git diff --quiet -- loja.json; then echo "Loja atualizada"; exit 0; fi
+          sha=$(git rev-parse HEAD:loja.json)
+          base64 -w0 loja.json > "$RUNNER_TEMP/catalogo.b64"
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/loja.json" \
+            -f branch=main -f sha="$sha" -f message="Atualizar catálogo da Loja Will" \
+            -F content=@"$RUNNER_TEMP/catalogo.b64" --silent
