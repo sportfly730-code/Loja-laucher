@@ -1,19 +1,292 @@
 {
   "apps": [
     {
+      "nome": "Alphaplay",
+      "package_name": "com.chsz.efile.alphaplay",
+      "version_code": 613,
+      "version_name": "a6.1.3-20260825",
+      "category": "TV",
+      "sha256": "eed9b8c3ee3b5a4a0eafc14c3047aa75cd71aa5365a06fc76596f527e4b2f69a",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/alphaplay.apk",
+      "file_size": 59325075
+    },
+    {
       "nome": "Bonito TV",
+      "package_name": "com.android.bonito.stb",
+      "version_code": 8,
+      "version_name": "1.0.3",
+      "category": "TV",
+      "sha256": "b962aec3b91bc7b19271691d1286b2cb73a18320af6b4420bcc81ad33f20643d",
       "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Bonito.Tv.apk",
-      "sha256": "b962aec3b91bc7b19271691d1286b2cb73a18320af6b4420bcc81ad33f20643d"
+      "file_size": 24627364
+    },
+    {
+      "nome": "BR TV",
+      "package_name": "com.ahead.driptv",
+      "version_code": 55101,
+      "version_name": "3.12.2",
+      "category": "TV",
+      "sha256": "601c92792aa6d5212d06af4582b537d3edeccee857139ff5037f7c702896ecfd",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/BrTv.apk",
+      "file_size": 54629213
+    },
+    {
+      "nome": "BRAS TV",
+      "package_name": "com.stream.bras",
+      "version_code": 8,
+      "version_name": "5.2.9",
+      "category": "TV",
+      "sha256": "1a3837b18684388ed1d33e3bd0e7b0b867a904ff9b44465b880a6c937f4f2b6c",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Bras.apk",
+      "file_size": 26482410
+    },
+    {
+      "nome": "DUNA GO",
+      "package_name": "com.labs.dunatv",
+      "version_code": 26,
+      "version_name": "1.0.25",
+      "category": "TV",
+      "sha256": "e55c43361a8678c5fbb933d5551a5aa7d84d981c9c057cea271845bfdf07bf1a",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/DunaGO.apk",
+      "file_size": 20285549
+    },
+    {
+      "nome": "Fogo TV",
+      "package_name": "com.hd.mixo.fogo",
+      "version_code": 101060001,
+      "version_name": "1.1.6.1",
+      "category": "TV",
+      "sha256": "e2671ffb407c9d03da38a51aaa7e2d7298a9dd0a22b773c971ffb94ad8d36fc8",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Fogo.Tv.apk",
+      "file_size": 34014242
+    },
+    {
+      "nome": "GoGoTV",
+      "package_name": "com.gogotv.next",
+      "version_code": 680,
+      "version_name": "3.6.290-tv",
+      "category": "TV",
+      "sha256": "285f92b6f443eff7bf795c90808d06de69c1056e77340c1102ce2f50cd813be5",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/GoGoTV.apk",
+      "file_size": 53438950
     },
     {
       "nome": "HigTV",
+      "package_name": "com.tvfilmesseries.app",
+      "version_code": 311,
+      "version_name": "2.9.21",
+      "category": "TV",
+      "sha256": "3b32650d99203e1cb7357381eb4a3c86b77aeb1bd5dfb78d247ddd7168da4eef",
       "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Higtv.apk",
-      "sha256": "3b32650d99203e1cb7357381eb4a3c86b77aeb1bd5dfb78d247ddd7168da4eef"
+      "file_size": 4620013
+    },
+    {
+      "nome": "Jaguar TV",
+      "package_name": "com.dd.kk.live",
+      "version_code": 1000564,
+      "version_name": "1.3.64",
+      "category": "TV",
+      "sha256": "5837f540c3c3431e6ed2b8b233cc6ee9bcce4774ebaa1aace3e861dea23b8bd7",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/jaguarTV.apk",
+      "file_size": 30517937
+    },
+    {
+      "nome": "Lupi TV",
+      "package_name": "com.android.lupi.stb",
+      "version_code": 7,
+      "version_name": "1.0.1",
+      "category": "TV",
+      "sha256": "534104f7255877d56b7ccdbd8bfa9a38ced27e24a5326a1abc61d8286ba8977b",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/LupiTV.apk",
+      "file_size": 23648150
+    },
+    {
+      "nome": "Nexa TV",
+      "package_name": "com.apptv.android.nexabox",
+      "version_code": 49,
+      "version_name": "1.2.2",
+      "category": "TV",
+      "sha256": "6af53b9c90e0776b6b636b566b93980ea829860fe8d494aaa1167c4b12642aa7",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Nexa.Tv.apk",
+      "file_size": 18388305
+    },
+    {
+      "nome": "NEXOCINE",
+      "package_name": "com.tv.client.droid.nexocine",
+      "version_code": 1010766,
+      "version_name": "1.1.7",
+      "category": "TV",
+      "sha256": "aea0d20d803860e0520854b20a0dc9d823079e5f9ab31e84e7db7fed39768abf",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/NEXOCINE.apk",
+      "file_size": 33465771
+    },
+    {
+      "nome": "Nova Era",
+      "package_name": "com.newbox2p",
+      "version_code": 304,
+      "version_name": "0.9.54",
+      "category": "TV",
+      "sha256": "c5cc1990f0f9c3772b16a5ea568af070513d30f9b3c769a28c4b61325bc32db5",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Nova.Era.apk",
+      "file_size": 25912970
+    },
+    {
+      "nome": "One TV",
+      "package_name": "com.brstudios.onetv",
+      "version_code": 2,
+      "version_name": "1.0.54",
+      "category": "TV",
+      "sha256": "40df04ce60b6bf31ce8e39890f8fe51a1814a6c70e6df815d6c613a7999b39fa",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/One.tv.apk",
+      "file_size": 76350521
+    },
+    {
+      "nome": "PotroPlay",
+      "package_name": "com.android.potroplay.stb",
+      "version_code": 13,
+      "version_name": "1.0.3",
+      "category": "TV",
+      "sha256": "0d4d8f58b82038590ca2962307d83856301f4aa7cbe52de281737c38abc820d0",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/PotroPlay.apk",
+      "file_size": 26686033
+    },
+    {
+      "nome": "Space Orbit Pay",
+      "package_name": "com.spacep2p.orbitpay",
+      "version_code": 13,
+      "version_name": "1.0.12",
+      "category": "TV",
+      "sha256": "d815d317a4e4f5030721d4a46e4169b6a5a2d22058f8bfe722d6794b687636d4",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Space.orbit.apk",
+      "file_size": 23759013
+    },
+    {
+      "nome": "STV",
+      "package_name": "com.bx.live.mobile",
+      "version_code": 20250818,
+      "version_name": "8.18.18.mb",
+      "category": "TV",
+      "sha256": "260447bac535e7703a72a84d1bf448e70c9e7db2b23c7f22b5ccabdc65d3c565",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/STV.apk",
+      "file_size": 34270708
+    },
+    {
+      "nome": "Tudo TV",
+      "package_name": "com.szm.droid.tudotv.stb",
+      "version_code": 16,
+      "version_name": "1.1.1",
+      "category": "TV",
+      "sha256": "a0ab592db3199f84307404c312755831b7697b774cfca6035110ad5a0c09d915",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/TudoTV.apk",
+      "file_size": 61962856
+    },
+    {
+      "nome": "TV+ Cinema",
+      "package_name": "com.mm.droid.cinema.tvmais",
+      "version_code": 1,
+      "version_name": "1.0.0",
+      "category": "TV",
+      "sha256": "c40eb120f7bdc8b0d69d16027fe59430d385fafecc4fa5c1a2f0524ae238add4",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/tv%2Bcinema11.apk",
+      "file_size": 40882475
+    },
+    {
+      "nome": "TV+ Express",
+      "package_name": "com.mm.droid.livetv.tvmais",
+      "version_code": 31,
+      "version_name": "2.0.7",
+      "category": "TV",
+      "sha256": "5dc33744eb38d836a54a1e57f24ac56baf39dc0318aec15b52ff0f8e6dcb811d",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/TVEBR.apk",
+      "file_size": 34206602
+    },
+    {
+      "nome": "UniCine",
+      "package_name": "com.vod.unicine.tvapp",
+      "version_code": 1000066,
+      "version_name": "1.0.0",
+      "category": "TV",
+      "sha256": "1194b4df5784a34e52dc948cfa99b44ad25a0dc3e841d05d729515ab8038a96e",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/UniCine.apk",
+      "file_size": 37488739
+    },
+    {
+      "nome": "UniTVnet",
+      "package_name": "com.unitvnet.tvod",
+      "version_code": 10800,
+      "version_name": "1.8.0",
+      "category": "TV",
+      "sha256": "6a94197aa76a16d2e5d2355c68dc53f05f33493ccdbc5293091e2955e49aefa6",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Unitv.Net.apk",
+      "file_size": 33630038
+    },
+    {
+      "nome": "Velo Play",
+      "package_name": "com.global.veloplaytv",
+      "version_code": 10500,
+      "version_name": "1.5.0",
+      "category": "TV",
+      "sha256": "2c56a9402e303c11431f6f910924171b25ebf56f875da5607d348cee41e8e5cd",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/veloplay.apk",
+      "file_size": 40528196
     },
     {
       "nome": "Xplay TV",
+      "package_name": "com.xplaytv.br",
+      "version_code": 1203,
+      "version_name": "4.0.8",
+      "category": "TV",
+      "sha256": "66372608645d0d1408dba0162b111d2230eef4f2930ee57d7e1795e2c9741c01",
       "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Xplay.TV.apk",
-      "sha256": "66372608645d0d1408dba0162b111d2230eef4f2930ee57d7e1795e2c9741c01"
+      "file_size": 12041226
+    },
+    {
+      "nome": "YouCine",
+      "package_name": "com.world.youcinetv",
+      "version_code": 11401,
+      "version_name": "1.14.1",
+      "category": "TV",
+      "sha256": "a2a70bf1f5d906dbc64e8296f2c15f932132503038c4c7af423bcea17664dc54",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Youcine.Limpa.dados.apk",
+      "file_size": 51167249
+    },
+    {
+      "nome": "ZUXOO V2",
+      "package_name": "com.zuxotvv2.tv",
+      "version_code": 103,
+      "version_name": "3.2.6",
+      "category": "TV",
+      "sha256": "f8146f906a722fdf5dcaeb905df7a642cb24cdc53234d09395eac8da29c32ff6",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Zuxo.Tv.apk",
+      "file_size": 6397058
+    },
+    {
+      "nome": "Zyro TV",
+      "package_name": "com.zyro.tv",
+      "version_code": 2,
+      "version_name": "1.0.1",
+      "category": "TV",
+      "sha256": "d361c1d930d1ca92c7c66678dc12ab743655d051f19f5aab47d8476e3d29670f",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Zyro.Tv.apk",
+      "file_size": 48028544
+    }
+  ],
+  "outras_versoes": [
+    {
+      "nome": "GoGoTV",
+      "package_name": "com.gogotv.next",
+      "version_code": 627,
+      "version_name": "3.6.237-fluidez",
+      "category": "TV",
+      "sha256": "17dbb89243ebc55c1301f7acc0bae33276c1cabca7c0d83166e17463a72886bf",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Gogo.tv.apk",
+      "file_size": 48494630
+    }
+  ],
+  "invalidos": [
+    {
+      "arquivo": "tudotv-tv.apk",
+      "sha256": "81ea086ea5b6d49671e0dfe680f8aa401a3a77df38ef05503586d16629112a5d"
     }
   ]
 }
