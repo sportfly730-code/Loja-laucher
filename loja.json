@@ -101,6 +101,16 @@
       "file_size": 23648150
     },
     {
+      "nome": "Neon",
+      "package_name": "com.neon.app",
+      "version_code": 10017,
+      "version_name": "1.0.17",
+      "category": "TV",
+      "sha256": "051e59152e1c7b8d194ebc80628e849bbe157ffd67ab6cdf3459d37c76857d33",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/neon-1.0.17.apk",
+      "file_size": 22080847
+    },
+    {
       "nome": "Nexa TV",
       "package_name": "com.apptv.android.nexabox",
       "version_code": 49,
@@ -213,12 +223,12 @@
     {
       "nome": "UniTVnet",
       "package_name": "com.unitvnet.tvod",
-      "version_code": 10800,
-      "version_name": "1.8.0",
+      "version_code": 11000,
+      "version_name": "1.10.0",
       "category": "TV",
-      "sha256": "6a94197aa76a16d2e5d2355c68dc53f05f33493ccdbc5293091e2955e49aefa6",
-      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Unitv.Net.apk",
-      "file_size": 33630038
+      "sha256": "bf13b02d7d63e1303855fd589f12f702be025bfcaa9c795be6c91c6af18f1a87",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/UniTVnet.1.10.0.apk",
+      "file_size": 35383520
     },
     {
       "nome": "Velo Play",
@@ -281,6 +291,16 @@
       "sha256": "17dbb89243ebc55c1301f7acc0bae33276c1cabca7c0d83166e17463a72886bf",
       "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Gogo.tv.apk",
       "file_size": 48494630
+    },
+    {
+      "nome": "UniTVnet",
+      "package_name": "com.unitvnet.tvod",
+      "version_code": 10800,
+      "version_name": "1.8.0",
+      "category": "TV",
+      "sha256": "6a94197aa76a16d2e5d2355c68dc53f05f33493ccdbc5293091e2955e49aefa6",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Unitv.Net.apk",
+      "file_size": 33630038
     }
   ],
   "invalidos": [
