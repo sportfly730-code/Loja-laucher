@@ -261,6 +261,16 @@
       "file_size": 12041226
     },
     {
+      "nome": "Xplus vod",
+      "package_name": "com.smalls.newvod",
+      "version_code": 12,
+      "version_name": "12.39",
+      "category": "TV",
+      "sha256": "46d5b0c1a33da91b057abf4cf370a5ac7c7639f058d0121733807c9eb4c88d76",
+      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Xplusvod.apk",
+      "file_size": 22537503
+    },
+    {
       "nome": "YouCine",
       "package_name": "com.world.youcinetv",
       "version_code": 11401,
@@ -291,32 +301,6 @@
       "file_size": 48028544
     }
   ],
-  "outras_versoes": [
-    {
-      "nome": "GoGoTV",
-      "package_name": "com.gogotv.next",
-      "version_code": 627,
-      "version_name": "3.6.237-fluidez",
-      "category": "TV",
-      "sha256": "17dbb89243ebc55c1301f7acc0bae33276c1cabca7c0d83166e17463a72886bf",
-      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Gogo.tv.apk",
-      "file_size": 48494630
-    },
-    {
-      "nome": "UniTVnet",
-      "package_name": "com.unitvnet.tvod",
-      "version_code": 10800,
-      "version_name": "1.8.0",
-      "category": "TV",
-      "sha256": "6a94197aa76a16d2e5d2355c68dc53f05f33493ccdbc5293091e2955e49aefa6",
-      "download": "https://github.com/sportfly730-code/Loja-laucher/releases/download/1.0/Unitv.Net.apk",
-      "file_size": 33630038
-    }
-  ],
-  "invalidos": [
-    {
-      "arquivo": "tudotv-tv.apk",
-      "sha256": "81ea086ea5b6d49671e0dfe680f8aa401a3a77df38ef05503586d16629112a5d"
-    }
-  ]
+  "outras_versoes": [],
+  "invalidos": []
 }
